@@ -7,3 +7,5 @@ python converter.py
 ```
 
 Pour contribuer : forkez ce dépôt, travaillez sur une branche `feature/...` et ouvrez une Pull Request vers la branche `develop` **de votre fork**.
+
+Nouvelle conversion disponible : mètres vers centimètres (m_vers_cm).
